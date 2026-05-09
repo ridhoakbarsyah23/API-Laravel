@@ -1,58 +1,114 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# API Laravel
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+REST API project built using Laravel framework with authentication, CRUD functionality, MySQL database integration, and secure API access.
 
-## About Laravel
+This project is suitable for backend services, mobile applications, frontend SPA integrations, and third-party API consumption.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+# Features
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+* RESTful API Architecture
+* Laravel Authentication
+* CRUD API Endpoint
+* MySQL Database Integration
+* JSON Response Format
+* API Validation
+* Middleware Authentication
+* Secure API Access
+* Environment Configuration
+* Clean Project Structure
 
-## Learning Laravel
+# Tech Stack
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## Backend
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+* PHP
+* Laravel
+* MySQL
+* Composer
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+## API Tools
 
-## Agentic Development
+* Postman
+* JSON
+* Bearer Token Authentication
 
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+# Installation
 
-```bash
-composer require laravel/boost --dev
+## 1. Clone Repository
+git clone https://github.com/ridhoakbarsyah23/API-Laravel.git
 
-php artisan boost:install
-```
+## 2. Masuk ke Folder Project
+cd API-Laravel
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+# Laravel Setup
 
-## Contributing
+## 1. Install Dependency
+composer install
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+# Database Configuration
 
-## Code of Conduct
+Edit file `.env`
+env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=api_laravel
+DB_USERNAME=root
+DB_PASSWORD=
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+# Migration
+Run migration database:
 
-## Security Vulnerabilities
+php artisan migrate
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+Jika menggunakan seeder: (Opsional)
 
-## License
+php artisan db:seed
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+# Run Laravel Server
+php artisan serve
+
+Server running on:
+
+http://127.0.0.1:8000
+
+# API Authentication
+
+Project menggunakan Bearer Token Authentication.
+
+Contoh header request:
+
+Authorization: Bearer YOUR_TOKEN
+
+
+# Testing API
+
+Gunakan aplikasi berikut untuk testing API:
+
+* Postman
+
+env
+APP_NAME=Laravel
+APP_ENV=local
+APP_KEY=
+APP_DEBUG=true
+APP_URL=http://127.0.0.1:8000
+
+LOG_CHANNEL=stack
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=jwt-api
+DB_USERNAME=root
+DB_PASSWORD=
+
+# Screenshots
+
+![Generate Token](screenshots/generate-token.png)
+![API Response](screenshots/products.png)
+
+# Author
+
+## Ridho Akbarsyah
