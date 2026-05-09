@@ -106,7 +106,10 @@ DB_PASSWORD=
 
 # Screenshots
 
+# Generate Token
 ![Generate Token](screenshots/generate-token.png)
+
+# Products API Response
 ![API Response](screenshots/products.png)
 
 # Author
